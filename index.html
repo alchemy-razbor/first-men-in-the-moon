@@ -87,57 +87,66 @@
     /* 1. Top compact header */
     .topbar {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      flex-direction: column;
+      gap: 7px;
       padding: 10px 14px;
       background: rgba(18, 24, 38, 0.88);
       backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       border-radius: var(--radius);
     }
+    .topbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-width: 0;
+    }
     .topbar-left {
       display: flex;
       align-items: center;
       gap: 10px;
       min-width: 0;
+      flex: 1;
     }
     .btn-toc {
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      padding: 8px 12px;
+      padding: 7px 11px;
       border-radius: var(--radius-sm);
       background: var(--bg-card);
       border: 1px solid var(--border);
       font-size: 13px;
       font-weight: 600;
       white-space: nowrap;
+      flex-shrink: 0;
       transition: background 0.15s, border-color 0.15s;
     }
     .btn-toc:hover {
       background: var(--bg-card-hover);
       border-color: var(--border-strong);
     }
-    .book-meta {
-      min-width: 0;
-    }
     .book-title {
       font-family: Georgia, "Times New Roman", serif;
       font-size: 16px;
       font-weight: 700;
       letter-spacing: 0.01em;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      line-height: 1.25;
+      min-width: 0;
     }
     .chapter-subtitle {
-      font-size: 12px;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.35;
       color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      margin-top: 2px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      padding-top: 6px;
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+    }
+    .in-telegram #btnLocalFiles {
+      display: none;
     }
     .topbar-right {
       display: flex;
@@ -312,9 +321,9 @@
       color: var(--text-muted);
     }
     .slide-caption {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      line-height: 1.35;
+      white-space: normal;
+      min-width: 0;
     }
     .slide-counter {
       flex-shrink: 0;
@@ -625,37 +634,38 @@
       transition: width 0.1s linear;
     }
 
-    /* Chapter questions compact list below active card */
+    /* Chapter questions full-width list below active card */
     .chapter-questions-strip {
       border-top: 1px solid var(--border);
       padding-top: 10px;
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
       gap: 7px;
-      align-items: center;
+      align-items: stretch;
     }
     .chapter-questions-strip.hidden { display: none; }
     .strip-label {
       font-size: 11.5px;
       color: var(--text-dim);
-      margin-right: 4px;
+      margin-bottom: 1px;
     }
     .q-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 10px;
-      border-radius: 99px;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      width: 100%;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 10px;
       background: var(--bg-card);
       border: 1px solid var(--border);
-      font-size: 12px;
-      color: var(--text-muted);
-      max-width: 100%;
+      font-size: 13px;
+      color: var(--text);
       transition: border-color 0.15s, color 0.15s, background 0.15s;
     }
     .q-pill:hover {
       border-color: var(--border-strong);
-      color: var(--text);
+      color: #fff;
       background: var(--bg-card-hover);
     }
     .q-pill.viewed {
@@ -665,14 +675,17 @@
     .q-pill-time {
       font-variant-numeric: tabular-nums;
       color: var(--accent);
-      font-weight: 600;
-      font-size: 11px;
+      font-weight: 700;
+      font-size: 12px;
+      flex-shrink: 0;
+      line-height: 1.4;
     }
     .q-pill-text {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      max-width: 280px;
+      flex: 1;
+      min-width: 0;
+      white-space: normal;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
     }
 
     /* Drawer: Table of Contents (27 chapters) */
@@ -954,31 +967,31 @@
   <div class="app-shell">
     <!-- 1. Top Bar -->
     <header class="topbar">
-      <div class="topbar-left">
-        <button id="btnToc" class="btn-toc" type="button" aria-label="Открыть оглавление">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="15" y2="18"/></svg>
-          <span>Оглавление</span>
-        </button>
-        <div class="book-meta">
+      <div class="topbar-row">
+        <div class="topbar-left">
+          <button id="btnToc" class="btn-toc" type="button" aria-label="Открыть оглавление">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="15" y2="18"/></svg>
+            <span>Оглавление</span>
+          </button>
           <div id="bookTitle" class="book-title">Первые люди на Луне</div>
-          <div id="chapterSubtitle" class="chapter-subtitle">Загрузка…</div>
+        </div>
+        <div class="topbar-right">
+          <div class="progress-pill">
+            <div class="progress-stats">
+              <span id="chapterProgressText">Глава 1 / 27</span>
+              <span>·</span>
+              <span>Shorts: <strong id="shortsCountText">0/36</strong></span>
+            </div>
+            <div class="book-progress-track">
+              <div id="bookProgressFill" class="book-progress-fill"></div>
+            </div>
+          </div>
+          <button id="btnLocalFiles" class="btn-icon-sm" type="button" title="Загрузить локальные файлы или демо-режим" aria-label="Локальные файлы">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </button>
         </div>
       </div>
-      <div class="topbar-right">
-        <div class="progress-pill">
-          <div class="progress-stats">
-            <span id="chapterProgressText">Глава 1 / 27</span>
-            <span>·</span>
-            <span>Shorts: <strong id="shortsCountText">0/36</strong></span>
-          </div>
-          <div class="book-progress-track">
-            <div id="bookProgressFill" class="book-progress-fill"></div>
-          </div>
-        </div>
-        <button id="btnLocalFiles" class="btn-icon-sm" type="button" title="Загрузить локальные файлы или демо-режим" aria-label="Локальные файлы">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-        </button>
-      </div>
+      <div id="chapterSubtitle" class="chapter-subtitle">Загрузка…</div>
     </header>
 
     <!-- Mode banner (only when fallback demo / local folder active) -->
