@@ -518,12 +518,11 @@
       background: var(--bg-elev);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 14px 16px;
-      min-height: 112px;
+      padding: 11px 14px;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      gap: 12px;
+      gap: 10px;
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
     .question-zone.has-active {
@@ -664,12 +663,14 @@
 
     /* Chapter questions full-width list below active card */
     .chapter-questions-strip {
-      border-top: 1px solid var(--border);
-      padding-top: 10px;
       display: flex;
       flex-direction: column;
       gap: 7px;
       align-items: stretch;
+    }
+    .question-zone.has-active .chapter-questions-strip {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
     }
     .chapter-questions-strip.hidden { display: none; }
     .strip-label {
@@ -1651,25 +1652,17 @@
         });
       }
 
-      function updateIdleHint(t) {
+      function updateIdleHint() {
         const ch = currentChapter();
         if (!ch) return;
         const qs = ch.questions || [];
         if (!qs.length) {
           elIdleDot.classList.remove('upcoming');
-          elIdleText.textContent = 'В этой главе нет всплывающих вопросов — наслаждайтесь пересказом.';
+          elIdleText.textContent = 'В этой главе нет дополнительных вопросов.';
           elIdleNextTime.textContent = '';
-          return;
-        }
-        const upcoming = qs.find((q) => q.time > t + 0.5);
-        if (upcoming) {
-          elIdleDot.classList.add('upcoming');
-          elIdleText.textContent = `В этой главе ${qs.length} ${qs.length === 1 ? 'вопрос' : qs.length < 5 ? 'вопроса' : 'вопросов'} к разбору. Следующая карточка появится ниже автоматически.`;
-          elIdleNextTime.textContent = `Следующий в ${fmtTime(upcoming.time)}`;
+          elQuestionIdle.classList.remove('hidden');
         } else {
-          elIdleDot.classList.remove('upcoming');
-          elIdleText.textContent = 'Все вопросы этой главы уже прозвучали — любой из них можно открыть ниже.';
-          elIdleNextTime.textContent = '';
+          elQuestionIdle.classList.add('hidden');
         }
       }
 
@@ -1681,8 +1674,7 @@
         state.activeQuestion = null;
         elQuestionCard.classList.remove('visible');
         elQuestionZone.classList.remove('has-active');
-        elQuestionIdle.classList.remove('hidden');
-        updateIdleHint(getCurrentTime());
+        updateIdleHint();
       }
 
       function showQuestionCard(q) {
