@@ -1714,19 +1714,6 @@
         document.body.style.overflow = 'hidden';
         syncTelegramBackButton();
 
-        // Enter true fullscreen (Telegram Mini App Bot API 8+ or browser Fullscreen API)
-        state.enteredTgFullscreen = false;
-        try {
-          if (tgApp && typeof tgApp.requestFullscreen === 'function' && !tgApp.isFullscreen) {
-            tgApp.requestFullscreen();
-            state.enteredTgFullscreen = true;
-          } else if (shortModal.requestFullscreen) {
-            shortModal.requestFullscreen().catch(() => {});
-          } else if (shortModal.webkitRequestFullscreen) {
-            shortModal.webkitRequestFullscreen();
-          }
-        } catch (_) {}
-
         const localShort = resolveAsset(q.shortSrc);
         if (localShort) {
           const video = document.createElement('video');
@@ -1784,16 +1771,12 @@
         syncTelegramBackButton();
         destroyShortPlayer();
 
-        // Exit fullscreen cleanly if active
+        // Exit manual fullscreen cleanly if user toggled it
         try {
           if (document.fullscreenElement === shortModal && document.exitFullscreen) {
             document.exitFullscreen().catch(() => {});
           } else if (document.webkitFullscreenElement === shortModal && document.webkitExitFullscreen) {
             document.webkitExitFullscreen();
-          }
-          if (state.enteredTgFullscreen && tgApp && typeof tgApp.exitFullscreen === 'function') {
-            tgApp.exitFullscreen();
-            state.enteredTgFullscreen = false;
           }
         } catch (_) {}
 
