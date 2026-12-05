@@ -883,6 +883,11 @@
       justify-content: space-between;
       gap: 10px;
     }
+    /* Inside Telegram Mini App: native BackButton + MainButton replace duplicate Short bars */
+    .in-telegram .short-header,
+    .in-telegram .short-footer {
+      display: none;
+    }
     .btn-return {
       flex: 1;
       padding: 11px 16px;
@@ -1166,27 +1171,58 @@
     (function () {
       'use strict';
 
-      // Telegram Mini App integration (no-op outside Telegram)
-      const tgApp = (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData !== undefined)
-        ? window.Telegram.WebApp : null;
+      // Telegram Mini App integration (strictly detected so regular browsers keep HTML controls)
+      const rawTg = window.Telegram && window.Telegram.WebApp;
+      const isInsideTelegram = Boolean(
+        rawTg && (
+          (rawTg.initData && rawTg.initData.length > 0) ||
+          (rawTg.platform && rawTg.platform !== 'unknown')
+        )
+      );
+      const tgApp = isInsideTelegram ? rawTg : null;
       try {
         if (tgApp) {
+          document.documentElement.classList.add('in-telegram');
           tgApp.ready();
           tgApp.expand();
           if (typeof tgApp.setHeaderColor === 'function') tgApp.setHeaderColor('#0b0f19');
           if (typeof tgApp.setBackgroundColor === 'function') tgApp.setBackgroundColor('#0b0f19');
+          if (typeof tgApp.setBottomBarColor === 'function') tgApp.setBottomBarColor('#0b0f19');
           if (typeof tgApp.disableVerticalSwipes === 'function') tgApp.disableVerticalSwipes();
         }
       } catch (_) {}
 
-      function syncTelegramBackButton() {
+      function syncTelegramNativeBars() {
         try {
-          if (!tgApp || !tgApp.BackButton) return;
-          const hasOverlay = shortModal.classList.contains('open')
+          if (!tgApp) return;
+          const shortOpen = shortModal.classList.contains('open');
+          const hasOverlay = shortOpen
             || tocDrawer.classList.contains('open')
             || localModal.classList.contains('open');
-          if (hasOverlay) tgApp.BackButton.show();
-          else tgApp.BackButton.hide();
+
+          if (tgApp.BackButton) {
+            if (hasOverlay) tgApp.BackButton.show();
+            else tgApp.BackButton.hide();
+          }
+
+          if (tgApp.MainButton) {
+            if (shortOpen) {
+              if (typeof tgApp.MainButton.setParams === 'function') {
+                tgApp.MainButton.setParams({
+                  text: 'Вернуться к пересказу',
+                  color: '#e8b86d',
+                  text_color: '#14110b',
+                  is_active: true,
+                  is_visible: true
+                });
+              } else {
+                tgApp.MainButton.setText('Вернуться к пересказу');
+                tgApp.MainButton.show();
+              }
+            } else {
+              tgApp.MainButton.hide();
+            }
+          }
         } catch (_) {}
       }
 
@@ -1196,6 +1232,11 @@
             if (shortModal.classList.contains('open')) closeShortModal();
             else if (tocDrawer.classList.contains('open')) closeToc();
             else if (localModal.classList.contains('open')) closeLocalModal();
+          });
+        }
+        if (tgApp && tgApp.MainButton) {
+          tgApp.MainButton.onClick(() => {
+            if (shortModal.classList.contains('open')) closeShortModal();
           });
         }
       } catch (_) {}
@@ -1692,7 +1733,7 @@
         destroyShortPlayer();
         shortModal.classList.add('open');
         document.body.style.overflow = 'hidden';
-        syncTelegramBackButton();
+        syncTelegramNativeBars();
 
         const localShort = resolveAsset(q.shortSrc);
         if (localShort) {
@@ -1748,7 +1789,7 @@
         if (!shortModal.classList.contains('open')) return;
         shortModal.classList.remove('open');
         document.body.style.overflow = '';
-        syncTelegramBackButton();
+        syncTelegramNativeBars();
         destroyShortPlayer();
 
         // Exit manual fullscreen cleanly if user toggled it
@@ -1921,7 +1962,7 @@
       function openToc() {
         tocBackdrop.classList.add('open');
         tocDrawer.classList.add('open');
-        syncTelegramBackButton();
+        syncTelegramNativeBars();
         const activeEl = tocList.querySelector('.toc-item.active');
         if (activeEl) activeEl.scrollIntoView({ block: 'center' });
       }
@@ -1929,7 +1970,7 @@
       function closeToc() {
         tocBackdrop.classList.remove('open');
         tocDrawer.classList.remove('open');
-        syncTelegramBackButton();
+        syncTelegramNativeBars();
       }
 
       // Timeline scrubbing (pointer events for desktop + touch)
@@ -2079,8 +2120,8 @@
       });
 
       // Local files & Demo fallback modal
-      function openLocalModal() { localModal.classList.add('open'); syncTelegramBackButton(); }
-      function closeLocalModal() { localModal.classList.remove('open'); syncTelegramBackButton(); }
+      function openLocalModal() { localModal.classList.add('open'); syncTelegramNativeBars(); }
+      function closeLocalModal() { localModal.classList.remove('open'); syncTelegramNativeBars(); }
       document.getElementById('btnLocalFiles').addEventListener('click', openLocalModal);
       document.getElementById('btnBannerLoad').addEventListener('click', openLocalModal);
       document.getElementById('btnCloseLocal').addEventListener('click', closeLocalModal);
