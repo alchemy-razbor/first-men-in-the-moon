@@ -1,0 +1,3427 @@
+{
+  "bookId": "first-men-in-the-moon",
+  "bookTitle": "Первые люди на Луне",
+  "bookAuthor": "Герберт Уэллс",
+  "bookSubtitle": "Интерактивный пересказ с вопросами и Shorts",
+  "totalDurationSec": 8325.55,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 214.04,
+      "audio": "media/chapters/ch00.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Городок в Кенте"
+        },
+        {
+          "time": 13.34,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Лавка тканей"
+        },
+        {
+          "time": 21.94,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Лекционный зал естественной истории"
+        },
+        {
+          "time": 32.54,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Микроскоп студента"
+        },
+        {
+          "time": 40.0,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Четыре книги"
+        },
+        {
+          "time": 49.98,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Сандгейт у моря"
+        },
+        {
+          "time": 59.22,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Дом на холме над морем"
+        },
+        {
+          "time": 63.36,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Рабочий стол писателя"
+        },
+        {
+          "time": 66.2,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Лимпн над низиной"
+        },
+        {
+          "time": 73.06,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Печатный станок"
+        },
+        {
+          "time": 75.94,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Журналы у газетчика"
+        },
+        {
+          "time": 85.4,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Смена веков"
+        },
+        {
+          "time": 91.76,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Солдаты уходят на войну"
+        },
+        {
+          "time": 114.46,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Древний свиток"
+        },
+        {
+          "time": 127.84,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Пушка, нацеленная на Луну"
+        },
+        {
+          "time": 137.08,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Физика против изобретения"
+        },
+        {
+          "time": 154.86,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Рассказчик пишет"
+        },
+        {
+          "time": 170.88,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Двое на холме"
+        },
+        {
+          "time": 188.34,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Кого послать?"
+        },
+        {
+          "time": 207.7,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Луна над Ла-Маншем"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_06",
+          "shortsCode": "1.5",
+          "time": 187.0,
+          "question": "Важно ли, кого человечество пошлёт к инопланетянам первым?",
+          "anchor": "Перед первой главой — вопрос, который задаст рамку всей истории",
+          "shortSrc": "media/shorts/short_1_05.mp4",
+          "youtubeId": "1YS8yE7Uaac",
+          "youtubeUrl": "https://youtu.be/1YS8yE7Uaac",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Банкрот в Лимпне и человек, который жужжал",
+      "shortTitle": "Банкрот в Лимпне и человек, который жужжал",
+      "duration": 322.38,
+      "audio": "media/chapters/ch01.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Терраса в Италии"
+        },
+        {
+          "time": 19.64,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Банкрот и кредитор"
+        },
+        {
+          "time": 49.22,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Мечта о театре"
+        },
+        {
+          "time": 64.68,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Дача в Лимпне"
+        },
+        {
+          "time": 75.6,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Холостяцкая кухня"
+        },
+        {
+          "time": 90.0,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Бедфорд за пьесой"
+        },
+        {
+          "time": 98.74,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Римская гавань — видение"
+        },
+        {
+          "time": 119.62,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Умирающие городки"
+        },
+        {
+          "time": 140.84,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Странная фигурка на закате"
+        },
+        {
+          "time": 152.1,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Жужжащий Кейвор"
+        },
+        {
+          "time": 171.02,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Взгляд на часы"
+        },
+        {
+          "time": 186.58,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Бедфорд выходит навстречу"
+        },
+        {
+          "time": 193.14,
+          "src": "media/slides/ch01_013.webp",
+          "title": "«Ваша минута уже истекла»"
+        },
+        {
+          "time": 219.1,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Бедфорд передразнивает"
+        },
+        {
+          "time": 226.12,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Сгорбленный уход"
+        },
+        {
+          "time": 233.3,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Визит: «Продайте мне дачу»"
+        },
+        {
+          "time": 251.8,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Палец у самого глаза"
+        },
+        {
+          "time": 256.6,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Дом с белыми трубами"
+        },
+        {
+          "time": 274.22,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Лекция с карандашом"
+        },
+        {
+          "time": 284.02,
+          "src": "media/slides/ch01_020.webp",
+          "title": "«В нём чувствовалась сила»"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Вещество, непроницаемое для тяготения",
+      "shortTitle": "Вещество, непроницаемое для тяготения",
+      "duration": 294.77,
+      "audio": "media/chapters/ch02.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Дом Кейвора"
+        },
+        {
+          "time": 12.37,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Лаборатория"
+        },
+        {
+          "time": 21.35,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Кейвор показывает хозяйство"
+        },
+        {
+          "time": 24.17,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Три помощника"
+        },
+        {
+          "time": 41.95,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Стекло, металл и тяготение"
+        },
+        {
+          "time": 79.03,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Кувшины с гелием"
+        },
+        {
+          "time": 89.29,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Лекция в кресле"
+        },
+        {
+          "time": 95.93,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Груз на соломинке"
+        },
+        {
+          "time": 101.69,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Пушки и броненосцы"
+        },
+        {
+          "time": 117.75,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Империя компаний"
+        },
+        {
+          "time": 135.05,
+          "src": "media/slides/ch02_011.webp",
+          "title": "«Мы стоим накануне»"
+        },
+        {
+          "time": 150.73,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Удивлённый Кейвор"
+        },
+        {
+          "time": 153.09,
+          "src": "media/slides/ch02_013.webp",
+          "title": "«Пропади она пропадом!»"
+        },
+        {
+          "time": 165.41,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Машина, делающая пушки"
+        },
+        {
+          "time": 177.51,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Мечта о портрете"
+        },
+        {
+          "time": 187.47,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Энтомолог и комар"
+        },
+        {
+          "time": 208.25,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Бедфорд ораторствует"
+        },
+        {
+          "time": 247.89,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Пиявка «мы»"
+        },
+        {
+          "time": 264.25,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Рукопожатие о монополии"
+        },
+        {
+          "time": 283.71,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Учёный и делец"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_03",
+          "shortsCode": "1.2",
+          "time": 195.56,
+          "question": "Почему именно эти герои: Кейвор и Бедфорд?",
+          "anchor": "Учёный, который живёт на воде и овощах, строит печи",
+          "shortSrc": "media/shorts/short_1_02.mp4",
+          "youtubeId": "B8OFyZhntl8",
+          "youtubeUrl": "https://youtu.be/B8OFyZhntl8",
+          "durationSec": 12
+        },
+        {
+          "id": "q_05",
+          "shortsCode": "1.4",
+          "time": 282.56,
+          "question": "Как герои вообще могли оказаться в одном шаре?",
+          "anchor": "И второй вопрос — о них обоих. В жизни мы обычно избегаем людей",
+          "shortSrc": "media/shorts/short_1_04.mp4",
+          "youtubeId": "p7PhBm-Otkc",
+          "youtubeUrl": "https://youtu.be/p7PhBm-Otkc",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Первая проба кейворита",
+      "shortTitle": "Первая проба кейворита",
+      "duration": 303.4,
+      "audio": "media/chapters/ch03.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Плавильная печь"
+        },
+        {
+          "time": 26.61,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Спор об угле"
+        },
+        {
+          "time": 58.25,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Кейвор над чертежом"
+        },
+        {
+          "time": 76.79,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Чай на веранде"
+        },
+        {
+          "time": 92.53,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Трубы улетают в небо"
+        },
+        {
+          "time": 109.89,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Вихрь подхватывает"
+        },
+        {
+          "time": 116.49,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Синеватая глыба к зениту"
+        },
+        {
+          "time": 123.73,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Глиняный человек"
+        },
+        {
+          "time": 140.39,
+          "src": "media/slides/ch03_009.webp",
+          "title": "«Поздравьте меня!»"
+        },
+        {
+          "time": 144.29,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Двое цепляются друг за друга"
+        },
+        {
+          "time": 152.75,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Рабочие в трактире"
+        },
+        {
+          "time": 160.75,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Разорённая округа"
+        },
+        {
+          "time": 171.73,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Чай среди осколков"
+        },
+        {
+          "time": 179.43,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Воздушный фонтан"
+        },
+        {
+          "time": 196.53,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Кожура с банана"
+        },
+        {
+          "time": 212.47,
+          "src": "media/slides/ch03_016.webp",
+          "title": "План с циклоном"
+        },
+        {
+          "time": 233.93,
+          "src": "media/slides/ch03_017.webp",
+          "title": "«Потеря невелика»"
+        },
+        {
+          "time": 263.93,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Бедфорд прикидывает"
+        },
+        {
+          "time": 283.31,
+          "src": "media/slides/ch03_019.webp",
+          "title": "«Сатану за хвост»"
+        },
+        {
+          "time": 294.15,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Забастовка трёх рабочих"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_09",
+          "shortsCode": "1.7",
+          "time": 247.8,
+          "question": "Кейвор говорит, что знание бесполезно без применения",
+          "anchor": "Учёный только что едва не уничтожил атмосферу",
+          "shortSrc": "media/shorts/short_1_07.mp4",
+          "youtubeId": "NNKda33X3BY",
+          "youtubeUrl": "https://youtu.be/NNKda33X3BY",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Шар со шторками",
+      "shortTitle": "Шар со шторками",
+      "duration": 264.92,
+      "audio": "media/chapters/ch04.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Озарение по дороге"
+        },
+        {
+          "time": 10.92,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Чай и объяснение"
+        },
+        {
+          "time": 35.56,
+          "src": "media/slides/ch04_003.webp",
+          "title": "«Я улечу вместе с ним»"
+        },
+        {
+          "time": 42.21,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Набросок шара"
+        },
+        {
+          "time": 61.28,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Яблоко в тесте"
+        },
+        {
+          "time": 69.7,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Книга о пушечном полёте"
+        },
+        {
+          "time": 84.06,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Шторы на гранях"
+        },
+        {
+          "time": 96.84,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Лавирование между светилами"
+        },
+        {
+          "time": 107.64,
+          "src": "media/slides/ch04_009.webp",
+          "title": "«На кой прах?»"
+        },
+        {
+          "time": 136.86,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Полярная экспедиция"
+        },
+        {
+          "time": 147.42,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Минералы Луны"
+        },
+        {
+          "time": 171.76,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Марс как санаторий"
+        },
+        {
+          "time": 179.66,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Пакетботы в космосе"
+        },
+        {
+          "time": 194.8,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Испанская монополия на золото"
+        },
+        {
+          "time": 208.28,
+          "src": "media/slides/ch04_015.webp",
+          "title": "Одержимые"
+        },
+        {
+          "time": 218.32,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Ночь над чертежами"
+        },
+        {
+          "time": 224.08,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Ребёнок в сказочной стране"
+        },
+        {
+          "time": 228.52,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Рассвет над мастерской"
+        },
+        {
+          "time": 236.56,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Гиббс носится рысью"
+        },
+        {
+          "time": 246.76,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Луна над мастерской"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_08",
+          "shortsCode": "1.6",
+          "time": 247.4,
+          "question": "Затянутое начало. Почему на Луну гг попадают только в 12 главе?",
+          "anchor": "Мы уже в четвёртом разделе, а шар ещё даже не построен",
+          "shortSrc": "media/shorts/short_1_06.mp4",
+          "youtubeId": "jaW_p295mmo",
+          "youtubeUrl": "https://youtu.be/jaW_p295mmo",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Бессонница и бегство в Кентербери",
+      "shortTitle": "Бессонница и бегство в Кентербери",
+      "duration": 259.23,
+      "audio": "media/chapters/ch05.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Расчищенная дорожка"
+        },
+        {
+          "time": 8.63,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Четвёрка лошадей"
+        },
+        {
+          "time": 12.89,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Стеклянный шар у крана"
+        },
+        {
+          "time": 24.67,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Шар в печи"
+        },
+        {
+          "time": 34.09,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Кучка припасов"
+        },
+        {
+          "time": 46.49,
+          "src": "media/slides/ch05_006.webp",
+          "title": "«На кой прах?»"
+        },
+        {
+          "time": 81.69,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Бессонная ночь"
+        },
+        {
+          "time": 95.39,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Полчище призраков"
+        },
+        {
+          "time": 113.85,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Падение в небо"
+        },
+        {
+          "time": 121.63,
+          "src": "media/slides/ch05_010.webp",
+          "title": "«Я не полечу»"
+        },
+        {
+          "time": 128.93,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Весеннее утро"
+        },
+        {
+          "time": 138.55,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Трактир у Ильгема"
+        },
+        {
+          "time": 160.65,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Сон на солнцепёке"
+        },
+        {
+          "time": 165.27,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Гостиница под Кентербери"
+        },
+        {
+          "time": 172.49,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Хозяйка-старушка"
+        },
+        {
+          "time": 190.75,
+          "src": "media/slides/ch05_016.webp",
+          "title": "«Ни за что на свете»"
+        },
+        {
+          "time": 214.23,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Скамья у дверей"
+        },
+        {
+          "time": 225.57,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Молодой месяц"
+        },
+        {
+          "time": 232.41,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Возвращение"
+        },
+        {
+          "time": 237.21,
+          "src": "media/slides/ch05_020.webp",
+          "title": "«Немножко развинтился»"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_10",
+          "shortsCode": "1.8",
+          "time": 249.48,
+          "question": "Строительство шара. Перед стартом: мечта, страх, возвращение",
+          "anchor": "Вот здесь стоит задуматься. Что произошло с Бедфордом в эту ночь",
+          "shortSrc": "media/shorts/short_1_08.mp4",
+          "youtubeId": "D90eWKS5HG4",
+          "youtubeUrl": "https://youtu.be/D90eWKS5HG4",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Полёт: «больше похоже на сновидение»",
+      "shortTitle": "Полёт: «больше похоже на сновидение»",
+      "duration": 321.85,
+      "audio": "media/chapters/ch06.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Посадка в шар"
+        },
+        {
+          "time": 8.77,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Груз внутри"
+        },
+        {
+          "time": 23.97,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Журнал и газета"
+        },
+        {
+          "time": 32.83,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Шекспир Кейвора"
+        },
+        {
+          "time": 66.05,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Крышка завинчена"
+        },
+        {
+          "time": 72.69,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Сомнения в темноте"
+        },
+        {
+          "time": 92.97,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Старт"
+        },
+        {
+          "time": 102.07,
+          "src": "media/slides/ch06_008.webp",
+          "title": "«Я вылезу!»"
+        },
+        {
+          "time": 125.37,
+          "src": "media/slides/ch06_009.webp",
+          "title": "«Вот мы и попались»"
+        },
+        {
+          "time": 139.73,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Невесомость"
+        },
+        {
+          "time": 149.01,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Сновидение, а не путешествие"
+        },
+        {
+          "time": 165.13,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Небесное воинство"
+        },
+        {
+          "time": 178.67,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Луна под ногами"
+        },
+        {
+          "time": 210.41,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Объявления о займах"
+        },
+        {
+          "time": 220.91,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Земной мир в объявлениях"
+        },
+        {
+          "time": 245.71,
+          "src": "media/slides/ch06_016.webp",
+          "title": "«Люди! Выбросьте из головы»"
+        },
+        {
+          "time": 259.49,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Воображаемые чудища"
+        },
+        {
+          "time": 275.61,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Вопрос о ружьях"
+        },
+        {
+          "time": 292.11,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Мать Земля между пальцами"
+        },
+        {
+          "time": 310.49,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Падение к Луне"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_11",
+          "shortsCode": "1.9",
+          "time": 230.24,
+          "question": "Полёт: путешествие как трансформация",
+          "anchor": "Что описывает здесь Уэллс?",
+          "shortSrc": "media/shorts/short_1_09.mp4",
+          "youtubeId": "eDzZ2T9aaAc",
+          "youtubeUrl": "https://youtu.be/eDzZ2T9aaAc",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Рассвет на Луне",
+      "shortTitle": "Рассвет на Луне",
+      "duration": 282.0,
+      "audio": "media/chapters/ch07.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Клинок белой зари"
+        },
+        {
+          "time": 8.1,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Подготовка к посадке"
+        },
+        {
+          "time": 18.14,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Хлоп — трах — бац!"
+        },
+        {
+          "time": 30.18,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Запотевшее стекло"
+        },
+        {
+          "time": 49.92,
+          "src": "media/slides/ch07_005.webp",
+          "title": "«Ждать»"
+        },
+        {
+          "time": 56.84,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Дно кратера"
+        },
+        {
+          "time": 77.6,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Свет семимильными шагами"
+        },
+        {
+          "time": 87.08,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Синее пятно в чёрном небе"
+        },
+        {
+          "time": 98.62,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Корона Солнца"
+        },
+        {
+          "time": 105.94,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Солнце бьёт, как копьё"
+        },
+        {
+          "time": 127.12,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Кипящий воздух"
+        },
+        {
+          "time": 131.6,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Шар катится по склону"
+        },
+        {
+          "time": 147.06,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Кувырком внутри"
+        },
+        {
+          "time": 155.3,
+          "src": "media/slides/ch07_014.webp",
+          "title": "«Мой милый мальчик»"
+        },
+        {
+          "time": 179.88,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Янтарное утро"
+        },
+        {
+          "time": 193.12,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Семена лопаются"
+        },
+        {
+          "time": 212.64,
+          "src": "media/slides/ch07_017.webp",
+          "title": "«Жизнь!»"
+        },
+        {
+          "time": 224.96,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Рост, как ртуть в термометре"
+        },
+        {
+          "time": 238.38,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Двое у стекла"
+        },
+        {
+          "time": 253.9,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Сотворение мира"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_01",
+          "shortsCode": "1.1",
+          "time": 262.4,
+          "question": "Почему описание Луны так цепляет?",
+          "anchor": "А вы бы что ответили? Мы знаем, что настоящая Луна совсем другая",
+          "shortSrc": "media/shorts/short_1_01.mp4",
+          "youtubeId": "VSV3VsK17pc",
+          "youtubeUrl": "https://youtu.be/VSV3VsK17pc",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Первые шаги по Луне",
+      "shortTitle": "Первые шаги по Луне",
+      "duration": 277.98,
+      "audio": "media/chapters/ch08.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Проба огнём"
+        },
+        {
+          "time": 23.28,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Противная микстура"
+        },
+        {
+          "time": 29.52,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Свист у крышки"
+        },
+        {
+          "time": 40.58,
+          "src": "media/slides/ch08_004.webp",
+          "title": "«Теперь он был храбрее меня»"
+        },
+        {
+          "time": 64.6,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Девственный снег"
+        },
+        {
+          "time": 70.66,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Первый шаг"
+        },
+        {
+          "time": 78.04,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Кейвор взлетает"
+        },
+        {
+          "time": 86.36,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Бедфорд висит на скале"
+        },
+        {
+          "time": 101.44,
+          "src": "media/slides/ch08_009.webp",
+          "title": "«Скинули помочи»"
+        },
+        {
+          "time": 110.64,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Сплошная пустыня"
+        },
+        {
+          "time": 132.24,
+          "src": "media/slides/ch08_011.webp",
+          "title": "«Не создан для людей»"
+        },
+        {
+          "time": 145.56,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Растение-ящерица"
+        },
+        {
+          "time": 151.96,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Падение в овраг"
+        },
+        {
+          "time": 159.5,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Блеяние ягнёнка"
+        },
+        {
+          "time": 176.58,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Оранжевый гриб"
+        },
+        {
+          "time": 187.84,
+          "src": "media/slides/ch08_016.webp",
+          "title": "«Луна не признаёт дисциплины»"
+        },
+        {
+          "time": 200.96,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Уроки прыжков"
+        },
+        {
+          "time": 216.24,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Кейвор распластан в воздухе"
+        },
+        {
+          "time": 232.68,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Отдых в ложбине"
+        },
+        {
+          "time": 250.64,
+          "src": "media/slides/ch08_020.webp",
+          "title": "«Где наш шар?!»"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_12",
+          "shortsCode": "1.10",
+          "time": 261.4,
+          "question": "Подлёт к Луне и первые часы на ней.",
+          "anchor": "Вопрос для размышления. На Земле главным в этой паре был Бедфорд",
+          "shortSrc": "media/shorts/short_1_10.mp4",
+          "youtubeId": "4LfYqiHVHGc",
+          "youtubeUrl": "https://youtu.be/4LfYqiHVHGc",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Заблудились на Луне. Лунный скот",
+      "shortTitle": "Заблудились на Луне. Лунный скот",
+      "duration": 289.49,
+      "audio": "media/chapters/ch09.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Спор о направлении"
+        },
+        {
+          "time": 20.83,
+          "src": "media/slides/ch09_002.webp",
+          "title": "«Какие же мы дураки!»"
+        },
+        {
+          "time": 28.53,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Подземные часы"
+        },
+        {
+          "time": 48.35,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Шёпот Кейвора"
+        },
+        {
+          "time": 56.67,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Скорлупа подземного мира"
+        },
+        {
+          "time": 66.87,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Залегли в чаще"
+        },
+        {
+          "time": 91.19,
+          "src": "media/slides/ch09_007.webp",
+          "title": "«Надо попытать счастья»"
+        },
+        {
+          "time": 108.33,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Ползком сквозь чащу"
+        },
+        {
+          "time": 117.71,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Клетки, как бусы"
+        },
+        {
+          "time": 133.53,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Лунная корова"
+        },
+        {
+          "time": 157.55,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Первый селенит"
+        },
+        {
+          "time": 176.23,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Затаились"
+        },
+        {
+          "time": 181.53,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Пастбище слизней"
+        },
+        {
+          "time": 203.43,
+          "src": "media/slides/ch09_014.webp",
+          "title": "«Отвратительные свиньи!»"
+        },
+        {
+          "time": 213.05,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Жёлтая площадка"
+        },
+        {
+          "time": 217.61,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Крышка поехала"
+        },
+        {
+          "time": 232.21,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Кейвор спасает Бедфорда"
+        },
+        {
+          "time": 243.51,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Взгляд в шахту"
+        },
+        {
+          "time": 261.87,
+          "src": "media/slides/ch09_019.webp",
+          "title": "«Те, которых мы видели, — не люди»"
+        },
+        {
+          "time": 282.39,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Мечта о пиве"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_13",
+          "shortsCode": "1.11",
+          "time": 97.4,
+          "question": "«Идти наудачу» как девиз человечества. Блуждание по Луне",
+          "anchor": "Запомните этот обмен репликами. Что он значит?",
+          "shortSrc": "media/shorts/short_1_11.mp4",
+          "youtubeId": "jQ7bZnCqrws",
+          "youtubeUrl": "https://youtu.be/jQ7bZnCqrws",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Грибы",
+      "shortTitle": "Грибы",
+      "duration": 298.91,
+      "audio": "media/chapters/ch10.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Коралловые поросли"
+        },
+        {
+          "time": 12.83,
+          "src": "media/slides/ch10_002.webp",
+          "title": "«Яд»"
+        },
+        {
+          "time": 26.35,
+          "src": "media/slides/ch10_003.webp",
+          "title": "«Попытаю счастья»"
+        },
+        {
+          "time": 39.77,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Борьба желания и страха"
+        },
+        {
+          "time": 45.07,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Пир"
+        },
+        {
+          "time": 64.45,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Находка для безработных"
+        },
+        {
+          "time": 84.05,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Пьяные глаза"
+        },
+        {
+          "time": 117.67,
+          "src": "media/slides/ch10_008.webp",
+          "title": "«Мы — продукты пищи»"
+        },
+        {
+          "time": 124.39,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Речь о завоевании"
+        },
+        {
+          "time": 137.23,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Империя сатрапов"
+        },
+        {
+          "time": 161.25,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Каравеллы Колумба"
+        },
+        {
+          "time": 170.41,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Бремя белого человека"
+        },
+        {
+          "time": 208.63,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Охапки грибов"
+        },
+        {
+          "time": 215.69,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Шесть селенитов"
+        },
+        {
+          "time": 229.39,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Мгновенное отрезвление"
+        },
+        {
+          "time": 236.61,
+          "src": "media/slides/ch10_016.webp",
+          "title": "«Гниды!»"
+        },
+        {
+          "time": 244.89,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Прыжок Кейвора"
+        },
+        {
+          "time": 254.69,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Плюх в кактусы"
+        },
+        {
+          "time": 260.55,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Падение Бедфорда"
+        },
+        {
+          "time": 277.63,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Темнота"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_17",
+          "shortsCode": "1.14",
+          "time": 267.92,
+          "question": "Что Уэллс хочет сказать о науке и о нас всех?",
+          "anchor": "Запомните этот вопрос. Кто первым напал на селенитов?",
+          "shortSrc": "media/shorts/short_1_14.mp4",
+          "youtubeId": "EQopkMQAKLQ",
+          "youtubeUrl": "https://youtu.be/EQopkMQAKLQ",
+          "durationSec": 12
+        },
+        {
+          "id": "q_14",
+          "shortsCode": "1.12",
+          "time": 280.92,
+          "question": "Первая встреча с селенитами. Под грибами выходит тень",
+          "anchor": "Вот здесь стоит задуматься. Зачем Уэллсу понадобились грибы?",
+          "shortSrc": "media/shorts/short_1_12.mp4",
+          "youtubeId": "nvd6gGceFSk",
+          "youtubeUrl": "https://youtu.be/nvd6gGceFSk",
+          "durationSec": 12
+        },
+        {
+          "id": "q_15",
+          "shortsCode": "1.13",
+          "time": 288.92,
+          "question": "Кого люди считают людьми, и почему воюют цивилизации",
+          "anchor": "А теперь вопрос пошире. Вспомните: бремя белого человека",
+          "shortSrc": "media/shorts/short_1_13.mp4",
+          "youtubeId": "9jsHBSRXz4A",
+          "youtubeUrl": "https://youtu.be/9jsHBSRXz4A",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. В плену. Лицо селенита",
+      "shortTitle": "В плену. Лицо селенита",
+      "duration": 296.43,
+      "audio": "media/chapters/ch11.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Грохочущая темнота"
+        },
+        {
+          "time": 3.87,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Детский шкаф"
+        },
+        {
+          "time": 19.37,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Цепи"
+        },
+        {
+          "time": 33.97,
+          "src": "media/slides/ch11_004.webp",
+          "title": "«Это сделали селениты»"
+        },
+        {
+          "time": 60.59,
+          "src": "media/slides/ch11_005.webp",
+          "title": "«Перестаньте жужжать!»"
+        },
+        {
+          "time": 68.77,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Полоска света"
+        },
+        {
+          "time": 77.07,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Силуэт в дверях"
+        },
+        {
+          "time": 93.99,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Птичий шаг"
+        },
+        {
+          "time": 107.29,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Маска вместо лица"
+        },
+        {
+          "time": 135.29,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Разглядывает людей"
+        },
+        {
+          "time": 140.27,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Глазами селенита"
+        },
+        {
+          "time": 149.69,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Двое в Гайд-парке"
+        },
+        {
+          "time": 179.03,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Фантазия Дюрера"
+        },
+        {
+          "time": 192.85,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Дверь закрывается"
+        },
+        {
+          "time": 200.75,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Ссора в темноте"
+        },
+        {
+          "time": 210.93,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Молчаливая ярость"
+        },
+        {
+          "time": 223.77,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Гипотезы Кейвора"
+        },
+        {
+          "time": 254.31,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Полая Луна"
+        },
+        {
+          "time": 266.71,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Повесть Кеплера"
+        },
+        {
+          "time": 273.21,
+          "src": "media/slides/ch11_020.webp",
+          "title": "«Как жаль, что вы не выяснили раньше»"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_18",
+          "shortsCode": "1.15",
+          "time": 282.0,
+          "question": "Почему возникает ненависть между двумя людьми на чужой планете?",
+          "anchor": "На всей Луне только два человека",
+          "shortSrc": "media/shorts/short_1_15.mp4",
+          "youtubeId": "iM6SZArxB6k",
+          "youtubeUrl": "https://youtu.be/iM6SZArxB6k",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. «Что такое Луна для нас или мы для Луны?»",
+      "shortTitle": "«Что такое Луна для нас или мы для Луны?»",
+      "duration": 306.92,
+      "audio": "media/chapters/ch12.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "«Затерялся»"
+        },
+        {
+          "time": 17.88,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Акционерные мечты"
+        },
+        {
+          "time": 33.7,
+          "src": "media/slides/ch12_003.webp",
+          "title": "«Что такое Луна для нас?»"
+        },
+        {
+          "time": 52.26,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Селениты и кнопки"
+        },
+        {
+          "time": 74.68,
+          "src": "media/slides/ch12_005.webp",
+          "title": "«По доброй воле»"
+        },
+        {
+          "time": 93.22,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Молекулярная физика"
+        },
+        {
+          "time": 108.12,
+          "src": "media/slides/ch12_007.webp",
+          "title": "«Проклятая наука!»"
+        },
+        {
+          "time": 118.14,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Дары науки"
+        },
+        {
+          "time": 150.46,
+          "src": "media/slides/ch12_009.webp",
+          "title": "Хладнокровие Кейвора"
+        },
+        {
+          "time": 159.88,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Жесты"
+        },
+        {
+          "time": 174.74,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Муравьи на задних лапках"
+        },
+        {
+          "time": 181.8,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Мост сходства"
+        },
+        {
+          "time": 194.12,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Треугольник мокрым пальцем"
+        },
+        {
+          "time": 208.64,
+          "src": "media/slides/ch12_014.webp",
+          "title": "«Осёл, безнадёжный осёл!»"
+        },
+        {
+          "time": 221.86,
+          "src": "media/slides/ch12_015.webp",
+          "title": "Кандалы как признак разума"
+        },
+        {
+          "time": 238.96,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Тоска по пьесе"
+        },
+        {
+          "time": 251.62,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Селениты с чашами"
+        },
+        {
+          "time": 267.96,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Рука-хобот"
+        },
+        {
+          "time": 284.24,
+          "src": "media/slides/ch12_019.webp",
+          "title": "Как бродяги в чужой кухне"
+        },
+        {
+          "time": 298.32,
+          "src": "media/slides/ch12_020.webp",
+          "title": "Двое и Луна"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_19",
+          "shortsCode": "1.16",
+          "time": 296.56,
+          "question": "«Что нам Луна и что мы Луне?» Вопрос о смысле",
+          "anchor": "И главный вопрос, который задал сам Бедфорд",
+          "shortSrc": "media/shorts/short_1_16.mp4",
+          "youtubeId": "FkvAA-OChWs",
+          "youtubeUrl": "https://youtu.be/FkvAA-OChWs",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. Машина в пещере и «Моя думает очень много»",
+      "shortTitle": "Машина в пещере и «Моя думает очень много»",
+      "duration": 322.33,
+      "audio": "media/chapters/ch13.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "Селениты расковывают"
+        },
+        {
+          "time": 22.09,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Кожа, как крылья жука"
+        },
+        {
+          "time": 49.75,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Взаимное подражание"
+        },
+        {
+          "time": 57.77,
+          "src": "media/slides/ch13_004.webp",
+          "title": "«Они хотят, чтобы мы встали»"
+        },
+        {
+          "time": 76.07,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Стражи со стрекалами"
+        },
+        {
+          "time": 88.87,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Конвой"
+        },
+        {
+          "time": 102.61,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Огромная машина"
+        },
+        {
+          "time": 119.75,
+          "src": "media/slides/ch13_008.webp",
+          "title": "Свет, как убегающее молоко"
+        },
+        {
+          "time": 134.71,
+          "src": "media/slides/ch13_009.webp",
+          "title": "Истинный масштаб"
+        },
+        {
+          "time": 151.25,
+          "src": "media/slides/ch13_010.webp",
+          "title": "«Люди не могут создать ничего подобного»"
+        },
+        {
+          "time": 162.35,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Поршни без рычагов"
+        },
+        {
+          "time": 184.61,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Проводник трогает лица"
+        },
+        {
+          "time": 193.77,
+          "src": "media/slides/ch13_013.webp",
+          "title": "«Моя думает очень много»"
+        },
+        {
+          "time": 214.95,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Смущённые селениты"
+        },
+        {
+          "time": 217.37,
+          "src": "media/slides/ch13_015.webp",
+          "title": "Хобот вокруг поясницы"
+        },
+        {
+          "time": 243.85,
+          "src": "media/slides/ch13_016.webp",
+          "title": "«Быть может, парабола…»"
+        },
+        {
+          "time": 246.91,
+          "src": "media/slides/ch13_017.webp",
+          "title": "Укол стрекалом"
+        },
+        {
+          "time": 260.17,
+          "src": "media/slides/ch13_018.webp",
+          "title": "Угрожающий жест"
+        },
+        {
+          "time": 275.55,
+          "src": "media/slides/ch13_019.webp",
+          "title": "«За кого вы нас принимаете?»"
+        },
+        {
+          "time": 290.29,
+          "src": "media/slides/ch13_020.webp",
+          "title": "Два беззащитных человека"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_20",
+          "shortsCode": "1.17",
+          "time": 165.64,
+          "question": "Машины в пещере: селениты могут быть умнее нас",
+          "anchor": "Вот здесь стоит задуматься. Кейвор, который ещё недавно кричал",
+          "shortSrc": "media/shorts/short_1_17.mp4",
+          "youtubeId": "q7et-iSgi5s",
+          "youtubeUrl": "https://youtu.be/q7et-iSgi5s",
+          "durationSec": 12
+        },
+        {
+          "id": "q_21",
+          "shortsCode": "1.18",
+          "time": 251.64,
+          "question": "Как доказать свою разумность селенитам",
+          "anchor": "Запомните этот вопрос. Чем Бедфорд и Кейвор собираются доказать",
+          "shortSrc": "media/shorts/short_1_18.mp4",
+          "youtubeId": "6d5EuFNW6HQ",
+          "youtubeUrl": "https://youtu.be/6d5EuFNW6HQ",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Раздел 14. Мостик над пропастью",
+      "shortTitle": "Мостик над пропастью",
+      "duration": 322.95,
+      "audio": "media/chapters/ch14.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch14_001.webp",
+          "title": "Враждебное молчание"
+        },
+        {
+          "time": 24.81,
+          "src": "media/slides/ch14_002.webp",
+          "title": "Побитая лошадь"
+        },
+        {
+          "time": 38.05,
+          "src": "media/slides/ch14_003.webp",
+          "title": "Холодный свет в жёлобе"
+        },
+        {
+          "time": 44.31,
+          "src": "media/slides/ch14_004.webp",
+          "title": "Туннель с кристаллами"
+        },
+        {
+          "time": 59.53,
+          "src": "media/slides/ch14_005.webp",
+          "title": "«Если бы они хотели убить нас…»"
+        },
+        {
+          "time": 86.25,
+          "src": "media/slides/ch14_006.webp",
+          "title": "Адские шуты"
+        },
+        {
+          "time": 91.63,
+          "src": "media/slides/ch14_007.webp",
+          "title": "Корка мира"
+        },
+        {
+          "time": 123.97,
+          "src": "media/slides/ch14_008.webp",
+          "title": "«Встреча двух миров!»"
+        },
+        {
+          "time": 134.81,
+          "src": "media/slides/ch14_009.webp",
+          "title": "Зверь в зоосаде"
+        },
+        {
+          "time": 174.83,
+          "src": "media/slides/ch14_010.webp",
+          "title": "Ручей падает в бездну"
+        },
+        {
+          "time": 188.01,
+          "src": "media/slides/ch14_011.webp",
+          "title": "Дощечка над пропастью"
+        },
+        {
+          "time": 197.55,
+          "src": "media/slides/ch14_012.webp",
+          "title": "Проводник идёт по доске"
+        },
+        {
+          "time": 202.53,
+          "src": "media/slides/ch14_013.webp",
+          "title": "Ужас на краю"
+        },
+        {
+          "time": 227.79,
+          "src": "media/slides/ch14_014.webp",
+          "title": "Подталкивают к мостику"
+        },
+        {
+          "time": 256.83,
+          "src": "media/slides/ch14_015.webp",
+          "title": "«Я придумал способ!»"
+        },
+        {
+          "time": 263.15,
+          "src": "media/slides/ch14_016.webp",
+          "title": "Удар цепью"
+        },
+        {
+          "time": 285.95,
+          "src": "media/slides/ch14_017.webp",
+          "title": "Изумлённый кулак"
+        },
+        {
+          "time": 300.73,
+          "src": "media/slides/ch14_018.webp",
+          "title": "Бегство селенитов"
+        },
+        {
+          "time": 304.51,
+          "src": "media/slides/ch14_019.webp",
+          "title": "«Деритесь этим!»"
+        },
+        {
+          "time": 313.21,
+          "src": "media/slides/ch14_020.webp",
+          "title": "«Вы всё испортили»"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_22",
+          "shortsCode": "1.19",
+          "time": 161.32,
+          "question": "Гипотезы в пути: зарождение этики и пределы логики",
+          "anchor": "Что нового появляется в словах Кейвора о великодушии?",
+          "shortSrc": "media/shorts/short_1_19.mp4",
+          "youtubeId": "Wf5RkhiXkHM",
+          "youtubeUrl": "https://youtu.be/Wf5RkhiXkHM",
+          "durationSec": 12
+        },
+        {
+          "id": "q_23",
+          "shortsCode": "1.20",
+          "time": 289.32,
+          "question": "Мост: бунт.  Бедфорд рвёт цепь, наматывает её на кулак и бьёт",
+          "anchor": "Отметим себе на будущее. Как хрупкость противника влияет",
+          "shortSrc": "media/shorts/short_1_20.mp4",
+          "youtubeId": "B0Wlrs5N7fM",
+          "youtubeUrl": "https://youtu.be/B0Wlrs5N7fM",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Раздел 15. Различные точки зрения",
+      "shortTitle": "Различные точки зрения",
+      "duration": 352.58,
+      "audio": "media/chapters/ch15.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch15_001.webp",
+          "title": "Подъём по расщелине"
+        },
+        {
+          "time": 15.15,
+          "src": "media/slides/ch15_002.webp",
+          "title": "Лес светящихся грибов"
+        },
+        {
+          "time": 20.81,
+          "src": "media/slides/ch15_003.webp",
+          "title": "Горький смех"
+        },
+        {
+          "time": 43.19,
+          "src": "media/slides/ch15_004.webp",
+          "title": "Картина Земли"
+        },
+        {
+          "time": 63.25,
+          "src": "media/slides/ch15_005.webp",
+          "title": "Тоска Бедфорда"
+        },
+        {
+          "time": 93.97,
+          "src": "media/slides/ch15_006.webp",
+          "title": "Змеи на даче"
+        },
+        {
+          "time": 113.57,
+          "src": "media/slides/ch15_007.webp",
+          "title": "«Пусть лучше муха…»"
+        },
+        {
+          "time": 123.39,
+          "src": "media/slides/ch15_008.webp",
+          "title": "Цепи из золота"
+        },
+        {
+          "time": 133.25,
+          "src": "media/slides/ch15_009.webp",
+          "title": "Мимолётный интерес"
+        },
+        {
+          "time": 146.15,
+          "src": "media/slides/ch15_010.webp",
+          "title": "Два выхода"
+        },
+        {
+          "time": 171.19,
+          "src": "media/slides/ch15_011.webp",
+          "title": "Пастухи-ковбои"
+        },
+        {
+          "time": 186.37,
+          "src": "media/slides/ch15_012.webp",
+          "title": "Надписи на стенах"
+        },
+        {
+          "time": 214.77,
+          "src": "media/slides/ch15_013.webp",
+          "title": "«Вы человек исключительный»"
+        },
+        {
+          "time": 227.15,
+          "src": "media/slides/ch15_014.webp",
+          "title": "Один из миллиона"
+        },
+        {
+          "time": 269.87,
+          "src": "media/slides/ch15_015.webp",
+          "title": "Золото, как старое железо"
+        },
+        {
+          "time": 278.43,
+          "src": "media/slides/ch15_016.webp",
+          "title": "Большой шар с ружьями"
+        },
+        {
+          "time": 282.05,
+          "src": "media/slides/ch15_017.webp",
+          "title": "«Господи помилуй!»"
+        },
+        {
+          "time": 304.83,
+          "src": "media/slides/ch15_018.webp",
+          "title": "«Лучше было бы мне явиться одному»"
+        },
+        {
+          "time": 314.71,
+          "src": "media/slides/ch15_019.webp",
+          "title": "Улика — грибы"
+        },
+        {
+          "time": 325.75,
+          "src": "media/slides/ch15_020.webp",
+          "title": "Грибы-фонари"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_24",
+          "shortsCode": "1.21",
+          "time": 347.36,
+          "question": "Столкновение двух систем,  люди чистого знания и люди практики.",
+          "anchor": "И главное: какие две точки зрения здесь сталкиваются?",
+          "shortSrc": "media/shorts/short_1_21.mp4",
+          "youtubeId": "kkgvzzu5rAw",
+          "youtubeUrl": "https://youtu.be/kkgvzzu5rAw",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "Раздел 16. Битва в пещере лунных мясников",
+      "shortTitle": "Битва в пещере лунных мясников",
+      "duration": 285.52,
+      "audio": "media/chapters/ch16.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch16_001.webp",
+          "title": "Вверх по расщелине"
+        },
+        {
+          "time": 7.12,
+          "src": "media/slides/ch16_002.webp",
+          "title": "Решётка и голубой свет"
+        },
+        {
+          "time": 31.88,
+          "src": "media/slides/ch16_003.webp",
+          "title": "«Только не теперь!»"
+        },
+        {
+          "time": 36.38,
+          "src": "media/slides/ch16_004.webp",
+          "title": "Отогнутые прутья"
+        },
+        {
+          "time": 45.88,
+          "src": "media/slides/ch16_005.webp",
+          "title": "Пещера мясников"
+        },
+        {
+          "time": 69.0,
+          "src": "media/slides/ch16_006.webp",
+          "title": "Тележка на канате"
+        },
+        {
+          "time": 78.2,
+          "src": "media/slides/ch16_007.webp",
+          "title": "Золотые инструменты"
+        },
+        {
+          "time": 130.76,
+          "src": "media/slides/ch16_008.webp",
+          "title": "Копьё, как жало"
+        },
+        {
+          "time": 139.5,
+          "src": "media/slides/ch16_009.webp",
+          "title": "Кейвор подражает"
+        },
+        {
+          "time": 144.32,
+          "src": "media/slides/ch16_010.webp",
+          "title": "Строй мясников"
+        },
+        {
+          "time": 158.9,
+          "src": "media/slides/ch16_011.webp",
+          "title": "Два золотых лома"
+        },
+        {
+          "time": 166.1,
+          "src": "media/slides/ch16_012.webp",
+          "title": "Удары в пустоту"
+        },
+        {
+          "time": 175.46,
+          "src": "media/slides/ch16_013.webp",
+          "title": "Бешеный бык"
+        },
+        {
+          "time": 184.4,
+          "src": "media/slides/ch16_014.webp",
+          "title": "Воображаемое оружие"
+        },
+        {
+          "time": 197.0,
+          "src": "media/slides/ch16_015.webp",
+          "title": "Самострел"
+        },
+        {
+          "time": 213.22,
+          "src": "media/slides/ch16_016.webp",
+          "title": "Прыжки через пещеру"
+        },
+        {
+          "time": 225.2,
+          "src": "media/slides/ch16_017.webp",
+          "title": "Куртка-мишень"
+        },
+        {
+          "time": 235.26,
+          "src": "media/slides/ch16_018.webp",
+          "title": "Атака"
+        },
+        {
+          "time": 259.7,
+          "src": "media/slides/ch16_019.webp",
+          "title": "Идиотский смех"
+        },
+        {
+          "time": 269.3,
+          "src": "media/slides/ch16_020.webp",
+          "title": "«Бедфорд! Бедфорд!»"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_25",
+          "shortsCode": "1.22",
+          "time": 97.8,
+          "question": "Бой у мясников: переговоры с позиции силы",
+          "anchor": "Вот здесь стоит задуматься. Кейвор надеется, что исследователь",
+          "shortSrc": "media/shorts/short_1_22.mp4",
+          "youtubeId": "bDgaWuAWM9Q",
+          "youtubeUrl": "https://youtu.be/bDgaWuAWM9Q",
+          "durationSec": 12
+        },
+        {
+          "id": "q_16",
+          "shortsCode": "1.13",
+          "time": 272.8,
+          "question": "Кого люди считают людьми, и почему воюют цивилизации",
+          "anchor": "А вы бы что ответили? Двое людей худо-бедно договариваются",
+          "shortSrc": "media/shorts/short_1_13.mp4",
+          "youtubeId": "9jsHBSRXz4A",
+          "youtubeUrl": "https://youtu.be/9jsHBSRXz4A",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Раздел 17. Снова под солнцем. «До свиданья»",
+      "shortTitle": "Снова под солнцем. «До свиданья»",
+      "duration": 336.78,
+      "audio": "media/chapters/ch17.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch17_001.webp",
+          "title": "Спиральная галерея"
+        },
+        {
+          "time": 16.28,
+          "src": "media/slides/ch17_002.webp",
+          "title": "Жужжание улья"
+        },
+        {
+          "time": 29.58,
+          "src": "media/slides/ch17_003.webp",
+          "title": "Огни недостижимого мира"
+        },
+        {
+          "time": 36.68,
+          "src": "media/slides/ch17_004.webp",
+          "title": "«Ничего»"
+        },
+        {
+          "time": 44.56,
+          "src": "media/slides/ch17_005.webp",
+          "title": "Два селенита удирают"
+        },
+        {
+          "time": 49.06,
+          "src": "media/slides/ch17_006.webp",
+          "title": "Выход к солнцу"
+        },
+        {
+          "time": 56.68,
+          "src": "media/slides/ch17_007.webp",
+          "title": "Изгнанники на родине"
+        },
+        {
+          "time": 64.82,
+          "src": "media/slides/ch17_008.webp",
+          "title": "Солнце клонится к западу"
+        },
+        {
+          "time": 112.32,
+          "src": "media/slides/ch17_009.webp",
+          "title": "Видение Центрального моря"
+        },
+        {
+          "time": 130.0,
+          "src": "media/slides/ch17_010.webp",
+          "title": "Монолог Кейвора"
+        },
+        {
+          "time": 134.22,
+          "src": "media/slides/ch17_011.webp",
+          "title": "Окоченелые тела"
+        },
+        {
+          "time": 151.42,
+          "src": "media/slides/ch17_012.webp",
+          "title": "Золото — ручательство"
+        },
+        {
+          "time": 183.76,
+          "src": "media/slides/ch17_013.webp",
+          "title": "Державы устремятся сюда"
+        },
+        {
+          "time": 207.0,
+          "src": "media/slides/ch17_014.webp",
+          "title": "Оружие для глупцов"
+        },
+        {
+          "time": 241.16,
+          "src": "media/slides/ch17_015.webp",
+          "title": "Тигр в Гайд-парке"
+        },
+        {
+          "time": 267.5,
+          "src": "media/slides/ch17_016.webp",
+          "title": "Платок на шипах"
+        },
+        {
+          "time": 273.04,
+          "src": "media/slides/ch17_017.webp",
+          "title": "План поисков"
+        },
+        {
+          "time": 289.46,
+          "src": "media/slides/ch17_018.webp",
+          "title": "Отказ от дубины"
+        },
+        {
+          "time": 307.04,
+          "src": "media/slides/ch17_019.webp",
+          "title": "«До свиданья»"
+        },
+        {
+          "time": 322.76,
+          "src": "media/slides/ch17_020.webp",
+          "title": "Платок на ветру"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_26",
+          "shortsCode": "1.23",
+          "time": 251.28,
+          "question": "Этика учёного: ответственность за знание",
+          "anchor": "На Земле Кейвор думал о практическом применении своего открытия",
+          "shortSrc": "media/shorts/short_1_23.mp4",
+          "youtubeId": "vwv0TRYoob8",
+          "youtubeUrl": "https://youtu.be/vwv0TRYoob8",
+          "durationSec": 12
+        },
+        {
+          "id": "q_27",
+          "shortsCode": "1.24",
+          "time": 331.28,
+          "question": "Кейвор предлагает искать шар поодиночке, в разных направлениях",
+          "anchor": "Почему Кейвор выдавил это до свиданья и смутился?",
+          "shortSrc": "media/shorts/short_1_24.mp4",
+          "youtubeId": "MxrB_SwpfzI",
+          "youtubeUrl": "https://youtu.be/MxrB_SwpfzI",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch18",
+      "number": 18,
+      "title": "Раздел 18. Бедфорд в одиночестве",
+      "shortTitle": "Бедфорд в одиночестве",
+      "duration": 335.29,
+      "audio": "media/chapters/ch18.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch18_001.webp",
+          "title": "Котловина с золотом"
+        },
+        {
+          "time": 22.25,
+          "src": "media/slides/ch18_002.webp",
+          "title": "Груды бесполезного золота"
+        },
+        {
+          "time": 39.73,
+          "src": "media/slides/ch18_003.webp",
+          "title": "«Зачем я жил?»"
+        },
+        {
+          "time": 59.95,
+          "src": "media/slides/ch18_004.webp",
+          "title": "Жизнь в обрывках"
+        },
+        {
+          "time": 81.67,
+          "src": "media/slides/ch18_005.webp",
+          "title": "Сон под кустом"
+        },
+        {
+          "time": 104.17,
+          "src": "media/slides/ch18_006.webp",
+          "title": "Поиски полукругами"
+        },
+        {
+          "time": 127.63,
+          "src": "media/slides/ch18_007.webp",
+          "title": "Вспышка в стёклах"
+        },
+        {
+          "time": 137.39,
+          "src": "media/slides/ch18_008.webp",
+          "title": "Бег к шару"
+        },
+        {
+          "time": 143.31,
+          "src": "media/slides/ch18_009.webp",
+          "title": "Руки на стекле"
+        },
+        {
+          "time": 148.71,
+          "src": "media/slides/ch18_010.webp",
+          "title": "Что-то удерживало внутри"
+        },
+        {
+          "time": 172.15,
+          "src": "media/slides/ch18_011.webp",
+          "title": "Отжившие растения"
+        },
+        {
+          "time": 178.81,
+          "src": "media/slides/ch18_012.webp",
+          "title": "Колонна с надписью"
+        },
+        {
+          "time": 195.37,
+          "src": "media/slides/ch18_013.webp",
+          "title": "Писк лилипута"
+        },
+        {
+          "time": 207.33,
+          "src": "media/slides/ch18_014.webp",
+          "title": "Шапочка Кейвора"
+        },
+        {
+          "time": 217.85,
+          "src": "media/slides/ch18_015.webp",
+          "title": "Записка"
+        },
+        {
+          "time": 238.87,
+          "src": "media/slides/ch18_016.webp",
+          "title": "Большеголовые окружают"
+        },
+        {
+          "time": 270.31,
+          "src": "media/slides/ch18_017.webp",
+          "title": "Первая снежинка"
+        },
+        {
+          "time": 290.57,
+          "src": "media/slides/ch18_018.webp",
+          "title": "Глаз закрывается"
+        },
+        {
+          "time": 313.59,
+          "src": "media/slides/ch18_019.webp",
+          "title": "«Я умру прыгая»"
+        },
+        {
+          "time": 325.41,
+          "src": "media/slides/ch18_020.webp",
+          "title": "Щелчок — и тьма"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_28",
+          "shortsCode": "1.25",
+          "time": 83.48,
+          "question": "Бедфорд один: «Зачем я вообще жил?»",
+          "anchor": "Вопрос для размышления. Зачем появился я на Земле?",
+          "shortSrc": "media/shorts/short_1_25.mp4",
+          "youtubeId": "FamU00IZCtE",
+          "youtubeUrl": "https://youtu.be/FamU00IZCtE",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch19",
+      "number": 19,
+      "title": "Раздел 19. В бесконечном пространстве: «Бедфорд был щелью»",
+      "shortTitle": "В бесконечном пространстве: «Бедфорд был щелью»",
+      "duration": 295.27,
+      "audio": "media/chapters/ch19.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch19_001.webp",
+          "title": "«Словно меня убили»"
+        },
+        {
+          "time": 25.81,
+          "src": "media/slides/ch19_002.webp",
+          "title": "Газета в невесомости"
+        },
+        {
+          "time": 39.65,
+          "src": "media/slides/ch19_003.webp",
+          "title": "Два полумесяца"
+        },
+        {
+          "time": 46.49,
+          "src": "media/slides/ch19_004.webp",
+          "title": "Бесконечно малая величина"
+        },
+        {
+          "time": 55.81,
+          "src": "media/slides/ch19_005.webp",
+          "title": "Видение Кейвора"
+        },
+        {
+          "time": 62.63,
+          "src": "media/slides/ch19_006.webp",
+          "title": "Практический человек"
+        },
+        {
+          "time": 96.91,
+          "src": "media/slides/ch19_007.webp",
+          "title": "Манёвр вокруг Луны"
+        },
+        {
+          "time": 113.69,
+          "src": "media/slides/ch19_008.webp",
+          "title": "Божество на листе лотоса"
+        },
+        {
+          "time": 121.99,
+          "src": "media/slides/ch19_009.webp",
+          "title": "Становлюсь всё больше"
+        },
+        {
+          "time": 128.51,
+          "src": "media/slides/ch19_010.webp",
+          "title": "Взгляд со стороны"
+        },
+        {
+          "time": 148.59,
+          "src": "media/slides/ch19_011.webp",
+          "title": "Муравей на песке"
+        },
+        {
+          "time": 162.33,
+          "src": "media/slides/ch19_012.webp",
+          "title": "Спешит на экзамен"
+        },
+        {
+          "time": 170.09,
+          "src": "media/slides/ch19_013.webp",
+          "title": "В гостиной дамы"
+        },
+        {
+          "time": 189.29,
+          "src": "media/slides/ch19_014.webp",
+          "title": "«И это тоже я?»"
+        },
+        {
+          "time": 210.29,
+          "src": "media/slides/ch19_015.webp",
+          "title": "Щипки и хлопки"
+        },
+        {
+          "time": 214.15,
+          "src": "media/slides/ch19_016.webp",
+          "title": "Перечитывает объявления"
+        },
+        {
+          "time": 231.61,
+          "src": "media/slides/ch19_017.webp",
+          "title": "«Кто же я такой?»"
+        },
+        {
+          "time": 237.61,
+          "src": "media/slides/ch19_018.webp",
+          "title": "Щель, сквозь которую глядят на жизнь"
+        },
+        {
+          "time": 265.53,
+          "src": "media/slides/ch19_019.webp",
+          "title": "Всё бесконечно мелкое"
+        },
+        {
+          "time": 275.35,
+          "src": "media/slides/ch19_020.webp",
+          "title": "Притяжение Земли"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_29",
+          "shortsCode": "1.26",
+          "time": 284.2,
+          "question": "В бесконечном пространстве: опыт растождествления  Бедфорда",
+          "anchor": "Вот здесь стоит задуматься. Откуда этот опыт полного растождествления",
+          "shortSrc": "media/shorts/short_1_26.mp4",
+          "youtubeId": "Ci9sb-7khmw",
+          "youtubeUrl": "https://youtu.be/Ci9sb-7khmw",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch20",
+      "number": 20,
+      "title": "Раздел 20. Возвращение в Литтлстоун",
+      "shortTitle": "Возвращение в Литтлстоун",
+      "duration": 317.5,
+      "audio": "media/chapters/ch20.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch20_001.webp",
+          "title": "Ночь на волнах"
+        },
+        {
+          "time": 3.68,
+          "src": "media/slides/ch20_002.webp",
+          "title": "Утро на отмели"
+        },
+        {
+          "time": 17.08,
+          "src": "media/slides/ch20_003.webp",
+          "title": "Кусочек Брайтона в пустыне"
+        },
+        {
+          "time": 24.88,
+          "src": "media/slides/ch20_004.webp",
+          "title": "«Алло, парень!»"
+        },
+        {
+          "time": 56.48,
+          "src": "media/slides/ch20_005.webp",
+          "title": "Купальщики и золото"
+        },
+        {
+          "time": 66.38,
+          "src": "media/slides/ch20_006.webp",
+          "title": "«На Луне»"
+        },
+        {
+          "time": 71.38,
+          "src": "media/slides/ch20_007.webp",
+          "title": "Процессия с золотом"
+        },
+        {
+          "time": 80.24,
+          "src": "media/slides/ch20_008.webp",
+          "title": "Мальчишка у шара"
+        },
+        {
+          "time": 91.2,
+          "src": "media/slides/ch20_009.webp",
+          "title": "Слишком короткий костюм"
+        },
+        {
+          "time": 125.78,
+          "src": "media/slides/ch20_010.webp",
+          "title": "«Фуу… взз!»"
+        },
+        {
+          "time": 138.42,
+          "src": "media/slides/ch20_011.webp",
+          "title": "«Проклятый мальчишка!»"
+        },
+        {
+          "time": 142.42,
+          "src": "media/slides/ch20_012.webp",
+          "title": "Шар в небе"
+        },
+        {
+          "time": 153.84,
+          "src": "media/slides/ch20_013.webp",
+          "title": "Подозрительная толпа"
+        },
+        {
+          "time": 163.16,
+          "src": "media/slides/ch20_014.webp",
+          "title": "Под одеялом"
+        },
+        {
+          "time": 183.54,
+          "src": "media/slides/ch20_015.webp",
+          "title": "Мудрость безмолвия"
+        },
+        {
+          "time": 215.46,
+          "src": "media/slides/ch20_016.webp",
+          "title": "Письмо в банк"
+        },
+        {
+          "time": 236.08,
+          "src": "media/slides/ch20_017.webp",
+          "title": "Клерки увозят золото"
+        },
+        {
+          "time": 252.9,
+          "src": "media/slides/ch20_018.webp",
+          "title": "Слухи"
+        },
+        {
+          "time": 297.04,
+          "src": "media/slides/ch20_019.webp",
+          "title": "Амальфи"
+        },
+        {
+          "time": 303.24,
+          "src": "media/slides/ch20_020.webp",
+          "title": "Полнолуние над морем"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_04",
+          "shortsCode": "1.3",
+          "time": 112.92,
+          "question": "Почему вся книга написана как воспоминания Бедфорда?",
+          "anchor": "Представьте, что эту историю рассказывал бы кто-то посторонний",
+          "shortSrc": "media/shorts/short_1_03.mp4",
+          "youtubeId": "V5mnltHMdFs",
+          "youtubeUrl": "https://youtu.be/V5mnltHMdFs",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch21",
+      "number": 21,
+      "title": "Раздел 21. Голос с Луны",
+      "shortTitle": "Голос с Луны",
+      "duration": 355.44,
+      "audio": "media/chapters/ch21.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch21_001.webp",
+          "title": "Рукопись продана"
+        },
+        {
+          "time": 4.31,
+          "src": "media/slides/ch21_002.webp",
+          "title": "Журнал с рассказом"
+        },
+        {
+          "time": 17.89,
+          "src": "media/slides/ch21_003.webp",
+          "title": "Известие в Алжире"
+        },
+        {
+          "time": 64.15,
+          "src": "media/slides/ch21_004.webp",
+          "title": "Обсерватория в Альпах"
+        },
+        {
+          "time": 68.99,
+          "src": "media/slides/ch21_005.webp",
+          "title": "Приёмник Вендиджи"
+        },
+        {
+          "time": 81.83,
+          "src": "media/slides/ch21_006.webp",
+          "title": "Сигналы из пространства"
+        },
+        {
+          "time": 87.43,
+          "src": "media/slides/ch21_007.webp",
+          "title": "Кейвор у передатчика"
+        },
+        {
+          "time": 116.59,
+          "src": "media/slides/ch21_008.webp",
+          "title": "«Бедный Бедфорд»"
+        },
+        {
+          "time": 128.43,
+          "src": "media/slides/ch21_009.webp",
+          "title": "Бедфорд читает версию Кейвора"
+        },
+        {
+          "time": 168.01,
+          "src": "media/slides/ch21_010.webp",
+          "title": "«Решил сдаться»"
+        },
+        {
+          "time": 191.19,
+          "src": "media/slides/ch21_011.webp",
+          "title": "Две версии"
+        },
+        {
+          "time": 236.55,
+          "src": "media/slides/ch21_012.webp",
+          "title": "Спуск в шахту"
+        },
+        {
+          "time": 243.19,
+          "src": "media/slides/ch21_013.webp",
+          "title": "Каменная губка"
+        },
+        {
+          "time": 251.67,
+          "src": "media/slides/ch21_014.webp",
+          "title": "Светящиеся каскады"
+        },
+        {
+          "time": 258.31,
+          "src": "media/slides/ch21_015.webp",
+          "title": "Озеро холодного огня"
+        },
+        {
+          "time": 272.29,
+          "src": "media/slides/ch21_016.webp",
+          "title": "Лодка по сапфировому гроту"
+        },
+        {
+          "time": 278.41,
+          "src": "media/slides/ch21_017.webp",
+          "title": "Лунные рыбаки"
+        },
+        {
+          "time": 283.29,
+          "src": "media/slides/ch21_018.webp",
+          "title": "Чёрная гадина"
+        },
+        {
+          "time": 311.95,
+          "src": "media/slides/ch21_019.webp",
+          "title": "Лихорадка и тоска"
+        },
+        {
+          "time": 332.65,
+          "src": "media/slides/ch21_020.webp",
+          "title": "Луна как сыр"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_02",
+          "shortsCode": "1.1",
+          "time": 339.4,
+          "question": "Почему описание Луны так цепляет?",
+          "anchor": "А вы бы что ответили? Вернёмся к самому первому впечатлению",
+          "shortSrc": "media/shorts/short_1_01.mp4",
+          "youtubeId": "VSV3VsK17pc",
+          "youtubeUrl": "https://youtu.be/VSV3VsK17pc",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch22",
+      "number": 22,
+      "title": "Раздел 22. Естественная история селенитов",
+      "shortTitle": "Естественная история селенитов",
+      "duration": 367.2,
+      "audio": "media/chapters/ch22.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch22_001.webp",
+          "title": "Исполинский муравейник"
+        },
+        {
+          "time": 34.76,
+          "src": "media/slides/ch22_002.webp",
+          "title": "Сотни типов"
+        },
+        {
+          "time": 63.36,
+          "src": "media/slides/ch22_003.webp",
+          "title": "Шар спускается в шахту"
+        },
+        {
+          "time": 67.38,
+          "src": "media/slides/ch22_004.webp",
+          "title": "Парашютист"
+        },
+        {
+          "time": 75.74,
+          "src": "media/slides/ch22_005.webp",
+          "title": "Толпа на пристани"
+        },
+        {
+          "time": 86.94,
+          "src": "media/slides/ch22_006.webp",
+          "title": "На носилках"
+        },
+        {
+          "time": 99.56,
+          "src": "media/slides/ch22_007.webp",
+          "title": "Фи-У"
+        },
+        {
+          "time": 124.06,
+          "src": "media/slides/ch22_008.webp",
+          "title": "Тзи-Пуфф"
+        },
+        {
+          "time": 128.44,
+          "src": "media/slides/ch22_009.webp",
+          "title": "Урок языка"
+        },
+        {
+          "time": 140.86,
+          "src": "media/slides/ch22_010.webp",
+          "title": "Художник"
+        },
+        {
+          "time": 144.02,
+          "src": "media/slides/ch22_011.webp",
+          "title": "Специалист по аналогиям"
+        },
+        {
+          "time": 156.18,
+          "src": "media/slides/ch22_012.webp",
+          "title": "Сердитый художник"
+        },
+        {
+          "time": 202.98,
+          "src": "media/slides/ch22_013.webp",
+          "title": "Басня о стрекозе и муравье"
+        },
+        {
+          "time": 209.82,
+          "src": "media/slides/ch22_014.webp",
+          "title": "«С людьми»"
+        },
+        {
+          "time": 247.38,
+          "src": "media/slides/ch22_015.webp",
+          "title": "Математик"
+        },
+        {
+          "time": 264.2,
+          "src": "media/slides/ch22_016.webp",
+          "title": "Счастливый пастух"
+        },
+        {
+          "time": 279.62,
+          "src": "media/slides/ch22_017.webp",
+          "title": "Составная часть машины"
+        },
+        {
+          "time": 296.32,
+          "src": "media/slides/ch22_018.webp",
+          "title": "Учёный в бочке"
+        },
+        {
+          "time": 325.14,
+          "src": "media/slides/ch22_019.webp",
+          "title": "Живая библиотека"
+        },
+        {
+          "time": 353.76,
+          "src": "media/slides/ch22_020.webp",
+          "title": "Зонтики в стойке"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_30",
+          "shortsCode": "1.27",
+          "time": 53.96,
+          "question": "«Естественная история селенитов»: замысел Уэллса",
+          "anchor": "Бедфорд называет главу Естественная история селенитов",
+          "shortSrc": "media/shorts/short_1_27.mp4",
+          "youtubeId": "XUhaJ4txYUg",
+          "youtubeUrl": "https://youtu.be/XUhaJ4txYUg",
+          "durationSec": 12
+        },
+        {
+          "id": "q_31",
+          "shortsCode": "1.28",
+          "time": 315.96,
+          "question": "Селениты - общество предельной специализации",
+          "anchor": "Вот здесь стоит задуматься. Мечтали ли вы когда-нибудь, чтобы обществом правил самый умный?",
+          "shortSrc": "media/shorts/short_1_28.mp4",
+          "youtubeId": "oJRWQa0kRpM",
+          "youtubeUrl": "https://youtu.be/oJRWQa0kRpM",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch23",
+      "number": 23,
+      "title": "Раздел 23. Дети в кувшинах и спящие рабочие",
+      "shortTitle": "Дети в кувшинах и спящие рабочие",
+      "duration": 342.31,
+      "audio": "media/chapters/ch23.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch23_001.webp",
+          "title": "Механические руки"
+        },
+        {
+          "time": 19.83,
+          "src": "media/slides/ch23_002.webp",
+          "title": "Уши, носы, мехи"
+        },
+        {
+          "time": 32.61,
+          "src": "media/slides/ch23_003.webp",
+          "title": "Карлики на ладони"
+        },
+        {
+          "time": 37.85,
+          "src": "media/slides/ch23_004.webp",
+          "title": "Вертельщики"
+        },
+        {
+          "time": 43.93,
+          "src": "media/slides/ch23_005.webp",
+          "title": "Лунные полицейские"
+        },
+        {
+          "time": 63.01,
+          "src": "media/slides/ch23_006.webp",
+          "title": "Кувшины"
+        },
+        {
+          "time": 78.15,
+          "src": "media/slides/ch23_007.webp",
+          "title": "Жалкая рука"
+        },
+        {
+          "time": 85.69,
+          "src": "media/slides/ch23_008.webp",
+          "title": "Фи-У объясняет"
+        },
+        {
+          "time": 93.17,
+          "src": "media/slides/ch23_009.webp",
+          "title": "Будущие скороходы"
+        },
+        {
+          "time": 132.35,
+          "src": "media/slides/ch23_010.webp",
+          "title": "Фабрика на Земле"
+        },
+        {
+          "time": 139.33,
+          "src": "media/slides/ch23_011.webp",
+          "title": "Грибная пещера"
+        },
+        {
+          "time": 152.57,
+          "src": "media/slides/ch23_012.webp",
+          "title": "«Он умер?»"
+        },
+        {
+          "time": 174.21,
+          "src": "media/slides/ch23_013.webp",
+          "title": "Спящие рабочие"
+        },
+        {
+          "time": 185.81,
+          "src": "media/slides/ch23_014.webp",
+          "title": "Поза покорного страдания"
+        },
+        {
+          "time": 201.87,
+          "src": "media/slides/ch23_015.webp",
+          "title": "Откатывает в тень"
+        },
+        {
+          "time": 230.25,
+          "src": "media/slides/ch23_016.webp",
+          "title": "Длинная дорога"
+        },
+        {
+          "time": 251.03,
+          "src": "media/slides/ch23_017.webp",
+          "title": "Стена-соты"
+        },
+        {
+          "time": 261.95,
+          "src": "media/slides/ch23_018.webp",
+          "title": "Матери выбирают игрушки"
+        },
+        {
+          "time": 291.17,
+          "src": "media/slides/ch23_019.webp",
+          "title": "Работницы-няньки"
+        },
+        {
+          "time": 316.51,
+          "src": "media/slides/ch23_020.webp",
+          "title": "Итог Бедфорда"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch24",
+      "number": 24,
+      "title": "Раздел 24. Великий Лунарий",
+      "shortTitle": "Великий Лунарий",
+      "duration": 360.13,
+      "audio": "media/chapters/ch24.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch24_001.webp",
+          "title": "Процессия"
+        },
+        {
+          "time": 31.69,
+          "src": "media/slides/ch24_002.webp",
+          "title": "Живая энциклопедия"
+        },
+        {
+          "time": 58.39,
+          "src": "media/slides/ch24_003.webp",
+          "title": "Знамёна и благовонные грибы"
+        },
+        {
+          "time": 67.29,
+          "src": "media/slides/ch24_004.webp",
+          "title": "Море насекомых"
+        },
+        {
+          "time": 77.33,
+          "src": "media/slides/ch24_005.webp",
+          "title": "Анфилада залов"
+        },
+        {
+          "time": 97.09,
+          "src": "media/slides/ch24_006.webp",
+          "title": "Наряд представителя человечества"
+        },
+        {
+          "time": 125.97,
+          "src": "media/slides/ch24_007.webp",
+          "title": "Лестница, как жертвенник"
+        },
+        {
+          "time": 133.67,
+          "src": "media/slides/ch24_008.webp",
+          "title": "Светящееся облачко"
+        },
+        {
+          "time": 146.05,
+          "src": "media/slides/ch24_009.webp",
+          "title": "Нимб из синих лучей"
+        },
+        {
+          "time": 162.33,
+          "src": "media/slides/ch24_010.webp",
+          "title": "Десять тысяч голов"
+        },
+        {
+          "time": 168.65,
+          "src": "media/slides/ch24_011.webp",
+          "title": "Величественно и убого"
+        },
+        {
+          "time": 212.85,
+          "src": "media/slides/ch24_012.webp",
+          "title": "Опрыскивают мозг"
+        },
+        {
+          "time": 218.13,
+          "src": "media/slides/ch24_013.webp",
+          "title": "Первый человек"
+        },
+        {
+          "time": 222.39,
+          "src": "media/slides/ch24_014.webp",
+          "title": "Полная тишина"
+        },
+        {
+          "time": 246.09,
+          "src": "media/slides/ch24_015.webp",
+          "title": "Фи-У переводит"
+        },
+        {
+          "time": 271.81,
+          "src": "media/slides/ch24_016.webp",
+          "title": "Лучи в лицо"
+        },
+        {
+          "time": 297.53,
+          "src": "media/slides/ch24_017.webp",
+          "title": "Дом против пещеры"
+        },
+        {
+          "time": 303.55,
+          "src": "media/slides/ch24_018.webp",
+          "title": "Два километра из шести тысяч"
+        },
+        {
+          "time": 321.99,
+          "src": "media/slides/ch24_019.webp",
+          "title": "Львы и тигры"
+        },
+        {
+          "time": 339.03,
+          "src": "media/slides/ch24_020.webp",
+          "title": "Игрушка ветров и волн"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ch25",
+      "number": 25,
+      "title": "Раздел 25. «Умы должны различаться» и «хорошо вооружённые скоты»",
+      "shortTitle": "«Умы должны различаться» и «хорошо вооружённые скоты»",
+      "duration": 339.47,
+      "audio": "media/chapters/ch25.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch25_001.webp",
+          "title": "«Кто мыслит? Кто управляет?»"
+        },
+        {
+          "time": 13.43,
+          "src": "media/slides/ch25_002.webp",
+          "title": "Окропить лоб"
+        },
+        {
+          "time": 25.95,
+          "src": "media/slides/ch25_003.webp",
+          "title": "Люди одного типа"
+        },
+        {
+          "time": 48.27,
+          "src": "media/slides/ch25_004.webp",
+          "title": "«Умы должны различаться»"
+        },
+        {
+          "time": 71.69,
+          "src": "media/slides/ch25_005.webp",
+          "title": "Умы, видимые насквозь"
+        },
+        {
+          "time": 93.95,
+          "src": "media/slides/ch25_006.webp",
+          "title": "Самодержцы"
+        },
+        {
+          "time": 110.71,
+          "src": "media/slides/ch25_007.webp",
+          "title": "Наука маленьких людей"
+        },
+        {
+          "time": 130.01,
+          "src": "media/slides/ch25_008.webp",
+          "title": "«Хорошо вооружённые скоты»"
+        },
+        {
+          "time": 144.85,
+          "src": "media/slides/ch25_009.webp",
+          "title": "Пар и города"
+        },
+        {
+          "time": 166.69,
+          "src": "media/slides/ch25_010.webp",
+          "title": "Много языков"
+        },
+        {
+          "time": 195.17,
+          "src": "media/slides/ch25_011.webp",
+          "title": "«Рисуйте мне картины»"
+        },
+        {
+          "time": 209.41,
+          "src": "media/slides/ch25_012.webp",
+          "title": "Гунны и крестоносцы"
+        },
+        {
+          "time": 213.09,
+          "src": "media/slides/ch25_013.webp",
+          "title": "Броненосец и пулемёт"
+        },
+        {
+          "time": 220.63,
+          "src": "media/slides/ch25_014.webp",
+          "title": "Колензо"
+        },
+        {
+          "time": 232.01,
+          "src": "media/slides/ch25_015.webp",
+          "title": "Аукали и бормотали"
+        },
+        {
+          "time": 257.45,
+          "src": "media/slides/ch25_016.webp",
+          "title": "«Но для чего это нужно?»"
+        },
+        {
+          "time": 272.07,
+          "src": "media/slides/ch25_017.webp",
+          "title": "Помехи на записи"
+        },
+        {
+          "time": 284.35,
+          "src": "media/slides/ch25_018.webp",
+          "title": "Тайный глушитель"
+        },
+        {
+          "time": 303.89,
+          "src": "media/slides/ch25_019.webp",
+          "title": "Допрос о тайне"
+        },
+        {
+          "time": 317.19,
+          "src": "media/slides/ch25_020.webp",
+          "title": "Кувшины с гелием"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_32",
+          "shortsCode": "1.29",
+          "time": 58.32,
+          "question": "Без различий в уме все захотят одного и того же?",
+          "anchor": "Почему Лунарий считает, что без различий в уме",
+          "shortSrc": "media/shorts/short_1_29.mp4",
+          "youtubeId": "QMQx8_HdqkM",
+          "youtubeUrl": "https://youtu.be/QMQx8_HdqkM",
+          "durationSec": 12
+        },
+        {
+          "id": "q_33",
+          "shortsCode": "1.30",
+          "time": 138.32,
+          "question": "«У вас нет великого властителя?» Почему люди воюют",
+          "anchor": "Вот здесь стоит задуматься. Почему Лунарий называет людей хорошо вооружёнными скотами?",
+          "shortSrc": "media/shorts/short_1_30.mp4",
+          "youtubeId": "kvPHGUXwzfU",
+          "youtubeUrl": "https://youtu.be/kvPHGUXwzfU",
+          "durationSec": 12
+        },
+        {
+          "id": "q_34",
+          "shortsCode": "1.30",
+          "time": 264.32,
+          "question": "«У вас нет великого властителя?» Почему люди воюют",
+          "anchor": "А вы бы что ответили? Согласились бы вы избавиться от войн",
+          "shortSrc": "media/shorts/short_1_30.mp4",
+          "youtubeId": "kvPHGUXwzfU",
+          "youtubeUrl": "https://youtu.be/kvPHGUXwzfU",
+          "durationSec": 12
+        }
+      ]
+    },
+    {
+      "id": "ch26",
+      "number": 26,
+      "title": "Раздел 26. Последнее послание",
+      "shortTitle": "Последнее послание",
+      "duration": 260.46,
+      "audio": "media/chapters/ch26.mp3",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch26_001.webp",
+          "title": "Над аппаратом"
+        },
+        {
+          "time": 10.13,
+          "src": "media/slides/ch26_002.webp",
+          "title": "Завеса"
+        },
+        {
+          "time": 26.09,
+          "src": "media/slides/ch26_003.webp",
+          "title": "Рассказ о войнах"
+        },
+        {
+          "time": 39.61,
+          "src": "media/slides/ch26_004.webp",
+          "title": "Роковое признание"
+        },
+        {
+          "time": 50.57,
+          "src": "media/slides/ch26_005.webp",
+          "title": "Холодный лунный разум"
+        },
+        {
+          "time": 58.75,
+          "src": "media/slides/ch26_006.webp",
+          "title": "Неделя молчания"
+        },
+        {
+          "time": 69.01,
+          "src": "media/slides/ch26_007.webp",
+          "title": "Кейвор бродит по Луне"
+        },
+        {
+          "time": 81.15,
+          "src": "media/slides/ch26_008.webp",
+          "title": "Крик среди ночи"
+        },
+        {
+          "time": 91.77,
+          "src": "media/slides/ch26_009.webp",
+          "title": "«Безумием с моей стороны…»"
+        },
+        {
+          "time": 100.21,
+          "src": "media/slides/ch26_010.webp",
+          "title": "Помеха"
+        },
+        {
+          "time": 109.79,
+          "src": "media/slides/ch26_011.webp",
+          "title": "Рывок назад"
+        },
+        {
+          "time": 113.57,
+          "src": "media/slides/ch26_012.webp",
+          "title": "«Возьми…»"
+        },
+        {
+          "time": 122.49,
+          "src": "media/slides/ch26_013.webp",
+          "title": "Обрыв"
+        },
+        {
+          "time": 131.25,
+          "src": "media/slides/ch26_014.webp",
+          "title": "«Лезно»"
+        },
+        {
+          "time": 139.99,
+          "src": "media/slides/ch26_015.webp",
+          "title": "Сон Бедфорда"
+        },
+        {
+          "time": 153.63,
+          "src": "media/slides/ch26_016.webp",
+          "title": "Уводят во мрак"
+        },
+        {
+          "time": 162.85,
+          "src": "media/slides/ch26_017.webp",
+          "title": "Молчание без конца"
+        },
+        {
+          "time": 169.73,
+          "src": "media/slides/ch26_018.webp",
+          "title": "Предисловие тридцать лет спустя"
+        },
+        {
+          "time": 200.99,
+          "src": "media/slides/ch26_019.webp",
+          "title": "Два мира"
+        },
+        {
+          "time": 248.55,
+          "src": "media/slides/ch26_020.webp",
+          "title": "Луна над Ла-Маншем"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_36",
+          "shortsCode": "1.32",
+          "time": 202.84,
+          "question": "Последнее послание. Кейвор рассказал Лунарию о войнах, насилии",
+          "anchor": "Вспомните вершину кратера",
+          "shortSrc": "media/shorts/short_1_32.mp4",
+          "youtubeId": "JLoX7BZLxGg",
+          "youtubeUrl": "https://youtu.be/JLoX7BZLxGg",
+          "durationSec": 12
+        },
+        {
+          "id": "q_35",
+          "shortsCode": "1.31",
+          "time": 233.84,
+          "question": "Что для людей сущностно, а что акцидентально, то есть случайно?",
+          "anchor": "Вспомните, чему удивлялся Лунарий",
+          "shortSrc": "media/shorts/short_1_31.mp4",
+          "youtubeId": "pACE7sd0kgM",
+          "youtubeUrl": "https://youtu.be/pACE7sd0kgM",
+          "durationSec": 12
+        },
+        {
+          "id": "q_07",
+          "shortsCode": "1.5",
+          "time": 247.84,
+          "question": "Важно ли, кого человечество пошлёт к инопланетянам первым?",
+          "anchor": "И наконец, вернёмся к вопросу, с которого мы начали",
+          "shortSrc": "media/shorts/short_1_05.mp4",
+          "youtubeId": "1YS8yE7Uaac",
+          "youtubeUrl": "https://youtu.be/1YS8yE7Uaac",
+          "durationSec": 12
+        }
+      ]
+    }
+  ]
+}
