@@ -27,6 +27,9 @@
   <meta name="twitter:title" content="Первые люди на Луне — Г. Уэллс (интерактивный пересказ)" />
   <meta name="twitter:description" content="27 глав, 540 иллюстраций и 36 вопросов с видеоразборами Shorts." />
   <meta name="twitter:image" content="https://itsave01.github.io/first-men-in-the-moon/og-cover.jpg" />
+
+  <!-- Official Telegram Mini App SDK (safe no-op in regular browsers) -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <style>
     :root {
       --bg: #0b0f19;
@@ -924,7 +927,7 @@
     .file-drop-row label { font-weight: 600; color: var(--accent); }
 
     @media (max-width: 640px) {
-      .app-shell { padding: 8px 8px 28px; gap: 9px; }
+      .app-shell { padding: 8px 8px calc(28px + env(safe-area-inset-bottom, 0px)); gap: 9px; }
       .topbar { padding: 8px 10px; }
       .book-title { font-size: 14.5px; }
       .progress-pill { display: none; }
@@ -1152,13 +1155,36 @@
       'use strict';
 
       // Telegram Mini App integration (no-op outside Telegram)
+      const tgApp = (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData !== undefined)
+        ? window.Telegram.WebApp : null;
       try {
-        if (window.Telegram && window.Telegram.WebApp) {
-          const tg = window.Telegram.WebApp;
-          tg.ready();
-          tg.expand();
-          if (typeof tg.setHeaderColor === 'function') tg.setHeaderColor('#0b0f19');
-          if (typeof tg.setBackgroundColor === 'function') tg.setBackgroundColor('#0b0f19');
+        if (tgApp) {
+          tgApp.ready();
+          tgApp.expand();
+          if (typeof tgApp.setHeaderColor === 'function') tgApp.setHeaderColor('#0b0f19');
+          if (typeof tgApp.setBackgroundColor === 'function') tgApp.setBackgroundColor('#0b0f19');
+          if (typeof tgApp.disableVerticalSwipes === 'function') tgApp.disableVerticalSwipes();
+        }
+      } catch (_) {}
+
+      function syncTelegramBackButton() {
+        try {
+          if (!tgApp || !tgApp.BackButton) return;
+          const hasOverlay = shortModal.classList.contains('open')
+            || tocDrawer.classList.contains('open')
+            || localModal.classList.contains('open');
+          if (hasOverlay) tgApp.BackButton.show();
+          else tgApp.BackButton.hide();
+        } catch (_) {}
+      }
+
+      try {
+        if (tgApp && tgApp.BackButton) {
+          tgApp.BackButton.onClick(() => {
+            if (shortModal.classList.contains('open')) closeShortModal();
+            else if (tocDrawer.classList.contains('open')) closeToc();
+            else if (localModal.classList.contains('open')) closeLocalModal();
+          });
         }
       } catch (_) {}
 
@@ -1661,6 +1687,7 @@
 
         destroyShortPlayer();
         shortModal.classList.add('open');
+        syncTelegramBackButton();
 
         const localShort = resolveAsset(q.shortSrc);
         if (localShort) {
@@ -1715,6 +1742,7 @@
       function closeShortModal() {
         if (!shortModal.classList.contains('open')) return;
         shortModal.classList.remove('open');
+        syncTelegramBackButton();
         destroyShortPlayer();
 
         // Restore exact position & resume if it was playing
@@ -1878,6 +1906,7 @@
       function openToc() {
         tocBackdrop.classList.add('open');
         tocDrawer.classList.add('open');
+        syncTelegramBackButton();
         const activeEl = tocList.querySelector('.toc-item.active');
         if (activeEl) activeEl.scrollIntoView({ block: 'center' });
       }
@@ -1885,6 +1914,7 @@
       function closeToc() {
         tocBackdrop.classList.remove('open');
         tocDrawer.classList.remove('open');
+        syncTelegramBackButton();
       }
 
       // Timeline scrubbing (pointer events for desktop + touch)
@@ -2017,8 +2047,8 @@
       });
 
       // Local files & Demo fallback modal
-      function openLocalModal() { localModal.classList.add('open'); }
-      function closeLocalModal() { localModal.classList.remove('open'); }
+      function openLocalModal() { localModal.classList.add('open'); syncTelegramBackButton(); }
+      function closeLocalModal() { localModal.classList.remove('open'); syncTelegramBackButton(); }
       document.getElementById('btnLocalFiles').addEventListener('click', openLocalModal);
       document.getElementById('btnBannerLoad').addEventListener('click', openLocalModal);
       document.getElementById('btnCloseLocal').addEventListener('click', closeLocalModal);
