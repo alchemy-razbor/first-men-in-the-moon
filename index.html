@@ -894,17 +894,6 @@
       text-align: center;
     }
     .btn-return:hover { background: var(--accent-hover); }
-    .btn-yt-ext {
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      font-size: 12.5px;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .btn-yt-ext:hover { color: var(--text); border-color: var(--border-strong); }
 
     /* Local Loader Modal */
     .local-modal {
@@ -1149,7 +1138,6 @@
       <div class="short-footer">
         <div class="short-footer-inner">
           <button id="btnReturnToBook" class="btn-return" type="button">Вернуться к пересказу</button>
-          <a id="btnOpenYtExternal" class="btn-yt-ext" href="#" target="_blank" rel="noopener noreferrer" style="display:none">YouTube ↗</a>
         </div>
       </div>
     </div>
@@ -1275,7 +1263,6 @@
       const shortModalTitle = document.getElementById('shortModalTitle');
       const shortModalSub = document.getElementById('shortModalSub');
       const shortPlayerArea = document.getElementById('shortPlayerArea');
-      const btnOpenYtExternal = document.getElementById('btnOpenYtExternal');
 
       const localModal = document.getElementById('localModal');
       const dirInput = document.getElementById('dirInput');
@@ -1701,13 +1688,6 @@
 
         shortModalTitle.textContent = q.question;
         shortModalSub.textContent = `Пересказ на паузе (${fmtTime(state.savedShortReturnTime)}) — вернёмся точно сюда`;
-
-        if (q.youtubeUrl) {
-          btnOpenYtExternal.href = q.youtubeUrl;
-          btnOpenYtExternal.style.display = 'inline-flex';
-        } else {
-          btnOpenYtExternal.style.display = 'none';
-        }
 
         destroyShortPlayer();
         shortModal.classList.add('open');
